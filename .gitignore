@@ -1,0 +1,7 @@
+# never commit secret material
+*.gpg
+*.asc
+*.key
+*.pem
+secrets/
+.secrets/
